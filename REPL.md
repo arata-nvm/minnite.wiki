@@ -51,4 +51,15 @@ REPLを実装したことで少し便利になりましたが、実行のたび�
 
 https://github.com/arata-nvm/minnite/commit/3b8a052b82187c233cadc6261377fd1c0d3850f5
 
-プログラム内に出てくる`vars[:]`が気になるならば、https://qiita.com/seihmd/items/d9bc98a4f4f606ecaef7 を参照するとよいです。（読み飛ばしても全く問題はありません）
+> プログラム内に出てくる`vars[:]`が気になるならば、https://qiita.com/seihmd/items/d9bc98a4f4f606ecaef7 を参照するとよいです。（読み飛ばしても全く問題はありません）
+
+<br>
+
+以上の変更によって、次のようなプログラムが実行できるようになりました。
+
+```
+> a=1;
+> b=a+9;
+> ?b;
+10
+```
